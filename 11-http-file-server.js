@@ -1,4 +1,4 @@
-//PRESENTATION
+//PRESENTATION http://localhost:8000/
 const http = require("http");
 const fs = require("fs");
 const port = Number(process.argv[2]);
@@ -12,7 +12,6 @@ const server = http.createServer(function (request, response) {
       response.destroy();
       return;
     }
-
     response.statusCode = 500;
     response.end("Could not read the file.");
   });
